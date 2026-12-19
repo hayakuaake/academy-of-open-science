@@ -1,0 +1,57 @@
+.contribute-intro { max-width: 650px; padding: 40px 0 33px; }
+.contribute-intro h1 { margin: 10px 0 11px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(40px, 5vw, 54px); font-weight: 400; line-height: 1.02; letter-spacing: -.045em; }
+.contribute-intro h1 em { color: #c3a4ff; }
+.contribute-intro > p:not(.eyebrow) { max-width: 510px; margin: 0; color: #9aa8b7; font-size: 12px; }
+.contribute-intro .primary-button { margin-top: 17px; }
+.contribution-section { padding: 18px; border: 1px solid #2a3542; border-radius: 8px; background: #10161e; }
+.section-title h2, .checklist-heading h2 { margin: 5px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 24px; font-weight: 400; letter-spacing: -.03em; }
+.section-title h2 em { color: #c0a0f3; }
+.contribution-tabs { display: flex; gap: 7px; margin-top: 18px; border-bottom: 1px solid #2c3744; }
+.contribution-tabs button { position: relative; padding: 8px 10px; border: 0; color: #8f9dac; background: transparent; font-size: 9px; cursor: pointer; }
+.contribution-tabs button[aria-selected="true"] { color: #d9c7f7; }
+.contribution-tabs button[aria-selected="true"]::after { position: absolute; right: 7px; bottom: -1px; left: 7px; height: 2px; background: #bb9af0; content: ""; }
+.contribution-tabs button:hover { color: white; }
+.contribution-panel[hidden] { display: none; }
+.contribution-panel { display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; padding: 20px 6px 5px; }
+.panel-number { color: #a98be1; font-size: 8px; font-weight: 780; letter-spacing: .12em; }
+.contribution-panel h3 { margin: 6px 0; font-size: 15px; font-weight: 630; }
+.contribution-panel > div:first-child > p { max-width: 430px; margin: 0; color: #9aa8b7; font-size: 10px; }
+.contribution-panel > div:first-child > a { display: inline-flex; margin-top: 12px; color: #c6a9f6; font-size: 9px; font-weight: 650; }
+.contribution-panel > div:first-child > a:hover { color: white; }
+.panel-aside { padding: 12px; border: 1px solid #303c49; border-radius: 6px; background: #131b24; }
+.panel-aside strong { color: #d2dbe4; font-size: 9px; }
+.panel-aside ul { display: grid; gap: 6px; margin: 8px 0 0; padding-left: 15px; color: #95a3b1; font-size: 9px; }
+.panel-aside li::marker { color: #9e7dd8; }
+.checklist-section { margin-top: 36px; }
+.checklist-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.checklist-heading h2 { font-size: 22px; }
+.checklist-heading > span { padding: 4px 8px; border: 1px solid #394552; border-radius: 20px; color: #9daab7; font-size: 8px; }
+.checklist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 13px; }
+.checklist label { display: flex; align-items: flex-start; gap: 10px; padding: 12px; border: 1px solid #2c3744; border-radius: 7px; background: #111820; cursor: pointer; }
+.checklist label:hover { border-color: #655484; }
+.checklist input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.custom-check { display: grid; flex: 0 0 16px; width: 16px; height: 16px; place-items: center; margin-top: 1px; border: 1px solid #596778; border-radius: 4px; color: #10151d; background: #0e141b; }
+.checklist input:checked + .custom-check { border-color: #ae8dea; background: #b99af0; }
+.checklist input:checked + .custom-check::after { content: "✓"; font-size: 11px; font-weight: 800; }
+.checklist input:focus-visible + .custom-check { outline: 2px solid #ae8cff; outline-offset: 3px; }
+.checklist label > span:last-child { display: grid; gap: 2px; }
+.checklist strong { color: #d8e0e8; font-size: 9px; font-weight: 650; }
+.checklist small { color: #8e9ba9; font-size: 8px; line-height: 1.55; }
+.checklist label:has(input:checked) strong { color: #9fd9b6; }
+.contribute-bottom { display: flex; align-items: center; gap: 13px; margin-top: 31px; padding: 16px; border: 1px solid #3d354d; border-radius: 7px; background: #171721; }
+.bottom-spark { color: #b998f0; font-size: 21px; }
+.contribute-bottom > div { flex: 1; }
+.contribute-bottom h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 400; }
+.contribute-bottom p { margin: 2px 0 0; color: #919eac; font-size: 9px; }
+.contribute-bottom .outline-link { font-size: 8px; }
+
+@media (max-width: 600px) {
+  .contribute-intro { padding: 31px 0 25px; }
+  .contribution-section { padding: 13px; }
+  .contribution-tabs { gap: 1px; }
+  .contribution-tabs button { padding: 8px 6px; font-size: 8px; }
+  .contribution-panel { grid-template-columns: 1fr; gap: 14px; padding-top: 15px; }
+  .checklist { grid-template-columns: 1fr; }
+  .contribute-bottom { flex-wrap: wrap; }
+  .contribute-bottom .outline-link { margin-left: 33px; }
+}
